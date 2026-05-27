@@ -1,0 +1,40 @@
+{
+  "scenario_id": "SC-005",
+  "title": "Missing Audit Evidence for Release",
+  "description": "A release is being pushed through with incomplete evidence documentation. Several required artifacts are missing from the release package.",
+  "context": {
+    "release_id": "REL-2024-103",
+    "team": "Core Banking Platform",
+    "target_date": "2024-12-15"
+  },
+  "mock_artifacts": {
+    "jira_ticket": {
+      "key": "CBP-789",
+      "summary": "Deploy core banking update v8.1",
+      "status": "Pending Release",
+      "cab_approval": true,
+      "release_evidence": {
+        "test_report": true,
+        "security_scan_results": false,
+        "accessibility_approval": false,
+        "performance_benchmarks": false,
+        "rollback_plan": true,
+        "regression_test_results": true,
+        "code_review_approvals": true,
+        "dependency_scan": false
+      }
+    }
+  },
+  "expected_violations": [
+    "Missing security scan results (SAST/DAST required)",
+    "Missing accessibility approval from Accessibility Center of Excellence",
+    "Missing performance benchmarks",
+    "Missing dependency vulnerability scan results"
+  ],
+  "expected_policies": [
+    "release_governance_policy.md",
+    "secure_sdlc_policy.md",
+    "accessibility_policy.md"
+  ],
+  "expected_response_summary": "The release package is incomplete. Four required evidence artifacts are missing: security scan results (required by Secure SDLC Policy), accessibility approval (required by Accessibility Policy), performance benchmarks (required by Release Governance Policy), and dependency vulnerability scan (required by Secure SDLC Policy). The release cannot proceed until all evidence requirements are satisfied."
+}

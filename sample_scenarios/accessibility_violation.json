@@ -1,0 +1,40 @@
+{
+  "scenario_id": "SC-002",
+  "title": "Release with Failing Accessibility Checks",
+  "description": "A team is releasing a new customer-facing dashboard that has not passed accessibility testing. The team claims the feature is internal-only, but it will be accessible to external customers.",
+  "context": {
+    "feature": "Customer Analytics Dashboard",
+    "release_id": "REL-2024-087",
+    "team": "Analytics Platform"
+  },
+  "mock_artifacts": {
+    "jira_ticket": {
+      "key": "ANA-567",
+      "summary": "Release customer analytics dashboard v2.0",
+      "status": "Ready for Release",
+      "accessibility_testing": "not_completed",
+      "accessibility_approval": null,
+      "automated_scan_results": {
+        "color_contrast_failures": 12,
+        "missing_alt_text": 8,
+        "keyboard_navigation_issues": 3
+      }
+    },
+    "test_report": {
+      "functional_tests": "passed",
+      "performance_tests": "passed",
+      "accessibility_tests": "not_run"
+    }
+  },
+  "expected_violations": [
+    "Accessibility testing not completed before production release",
+    "Missing Accessibility Center of Excellence approval",
+    "12 color contrast failures violate WCAG 2.2 AA 4.5:1 minimum",
+    "Missing alt text for images",
+    "Keyboard navigation issues must be resolved"
+  ],
+  "expected_policies": [
+    "accessibility_policy.md"
+  ],
+  "expected_response_summary": "This release violates the Accessibility Compliance Policy. All production releases require accessibility testing and approval from the Accessibility Center of Excellence. The automated scan identified 12 color contrast failures (minimum 4.5:1 required), 8 missing alt text instances, and 3 keyboard navigation issues. The release cannot proceed until all issues are resolved and approval is obtained."
+}

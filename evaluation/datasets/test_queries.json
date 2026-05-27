@@ -1,0 +1,362 @@
+[
+  {
+    "id": "q001",
+    "query": "What encryption standard is required for data at rest?",
+    "expected_answer_keywords": ["AES-256", "at rest"],
+    "expected_source": "information_security_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "security"
+  },
+  {
+    "id": "q002",
+    "query": "Are shared accounts allowed?",
+    "expected_answer_keywords": ["shared accounts", "prohibited", "not allowed"],
+    "expected_source": "information_security_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "security"
+  },
+  {
+    "id": "q003",
+    "query": "What WCAG level is required for our applications?",
+    "expected_answer_keywords": ["WCAG 2.2", "AA"],
+    "expected_source": "accessibility_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "accessibility"
+  },
+  {
+    "id": "q004",
+    "query": "Are accessibility checks mandatory before release?",
+    "expected_answer_keywords": ["mandatory", "before", "release", "accessibility"],
+    "expected_source": "accessibility_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "accessibility"
+  },
+  {
+    "id": "q005",
+    "query": "How long can customer data be retained?",
+    "expected_answer_keywords": ["3 years", "retention"],
+    "expected_source": "gdpr_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "privacy"
+  },
+  {
+    "id": "q006",
+    "query": "What qualifies as sensitive personal data?",
+    "expected_answer_keywords": ["PII", "classification", "sensitive"],
+    "expected_source": "gdpr_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "privacy"
+  },
+  {
+    "id": "q007",
+    "query": "How quickly must a data breach be reported to authorities?",
+    "expected_answer_keywords": ["72 hours"],
+    "expected_source": "gdpr_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "privacy"
+  },
+  {
+    "id": "q008",
+    "query": "Is SAST scanning mandatory for all code changes?",
+    "expected_answer_keywords": ["SAST", "mandatory", "scanning"],
+    "expected_source": "secure_sdlc_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "engineering"
+  },
+  {
+    "id": "q009",
+    "query": "Can deployments bypass QA approval?",
+    "expected_answer_keywords": ["QA", "approval", "required", "cannot bypass"],
+    "expected_source": "secure_sdlc_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "engineering"
+  },
+  {
+    "id": "q010",
+    "query": "How quickly must Sev-1 incidents be escalated?",
+    "expected_answer_keywords": ["15 minutes", "Sev-1"],
+    "expected_source": "incident_management_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "incident_management"
+  },
+  {
+    "id": "q011",
+    "query": "Is RCA mandatory after production outages?",
+    "expected_answer_keywords": ["RCA", "mandatory", "Sev-1", "Sev-2"],
+    "expected_source": "incident_management_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "incident_management"
+  },
+  {
+    "id": "q012",
+    "query": "Can AI generate customer communications without review?",
+    "expected_answer_keywords": ["human review", "required", "prohibited", "customer-facing"],
+    "expected_source": "ai_governance_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "ai_governance"
+  },
+  {
+    "id": "q013",
+    "query": "Is human review required for AI decisions?",
+    "expected_answer_keywords": ["human oversight", "required", "review"],
+    "expected_source": "ai_governance_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "ai_governance"
+  },
+  {
+    "id": "q014",
+    "query": "Can production deployment occur without a rollback plan?",
+    "expected_answer_keywords": ["rollback", "mandatory", "required", "cannot"],
+    "expected_source": "release_governance_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "release_management"
+  },
+  {
+    "id": "q015",
+    "query": "What evidence is needed before release approval?",
+    "expected_answer_keywords": ["test reports", "security scan", "accessibility", "evidence"],
+    "expected_source": "release_governance_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "release_management"
+  },
+  {
+    "id": "q016",
+    "query": "Can vendors access production data directly?",
+    "expected_answer_keywords": ["no direct", "production access", "prohibited"],
+    "expected_source": "vendor_risk_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "vendor_management"
+  },
+  {
+    "id": "q017",
+    "query": "Does this deployment violate security policy? We are deploying a new API endpoint that processes customer PII without encryption and uses shared service accounts.",
+    "expected_answer_keywords": ["violation", "encryption", "shared accounts", "non-compliant"],
+    "expected_source": "information_security_policy.md",
+    "expected_agent": "compliance_validation",
+    "difficulty": "medium",
+    "domain": "security"
+  },
+  {
+    "id": "q018",
+    "query": "Assess the risk of deploying without accessibility testing to meet a deadline.",
+    "expected_answer_keywords": ["risk", "high", "accessibility", "WCAG"],
+    "expected_source": "accessibility_policy.md",
+    "expected_agent": "risk_assessment",
+    "difficulty": "medium",
+    "domain": "accessibility"
+  },
+  {
+    "id": "q019",
+    "query": "Generate an audit report for our Q4 release that skipped regression testing.",
+    "expected_answer_keywords": ["audit", "regression testing", "finding", "recommendation"],
+    "expected_source": "release_governance_policy.md",
+    "expected_agent": "audit_report",
+    "difficulty": "hard",
+    "domain": "release_management"
+  },
+  {
+    "id": "q020",
+    "query": "Why does the GDPR policy apply to our customer analytics feature?",
+    "expected_answer_keywords": ["GDPR", "personal data", "processing", "applies because"],
+    "expected_source": "gdpr_policy.md",
+    "expected_agent": "explanation",
+    "difficulty": "medium",
+    "domain": "privacy"
+  },
+  {
+    "id": "q021",
+    "query": "What is the minimum password length requirement?",
+    "expected_answer_keywords": ["12 characters"],
+    "expected_source": "information_security_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "security"
+  },
+  {
+    "id": "q022",
+    "query": "What MFA requirements exist?",
+    "expected_answer_keywords": ["MFA", "mandatory", "multi-factor"],
+    "expected_source": "information_security_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "security"
+  },
+  {
+    "id": "q023",
+    "query": "What is the minimum color contrast ratio for text?",
+    "expected_answer_keywords": ["4.5:1", "contrast"],
+    "expected_source": "accessibility_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "accessibility"
+  },
+  {
+    "id": "q024",
+    "query": "How many code review approvers are needed for production changes?",
+    "expected_answer_keywords": ["2", "approvers"],
+    "expected_source": "secure_sdlc_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "engineering"
+  },
+  {
+    "id": "q025",
+    "query": "What is the minimum unit test coverage required?",
+    "expected_answer_keywords": ["80%", "coverage"],
+    "expected_source": "secure_sdlc_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "engineering"
+  },
+  {
+    "id": "q026",
+    "query": "What are the production deployment windows?",
+    "expected_answer_keywords": ["Tuesday", "Thursday", "6AM", "10AM"],
+    "expected_source": "release_governance_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "release_management"
+  },
+  {
+    "id": "q027",
+    "query": "When are change freeze periods?",
+    "expected_answer_keywords": ["last 2 weeks", "quarter"],
+    "expected_source": "release_governance_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "release_management"
+  },
+  {
+    "id": "q028",
+    "query": "What is the right to deletion SLA?",
+    "expected_answer_keywords": ["30 days", "deletion"],
+    "expected_source": "gdpr_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "privacy"
+  },
+  {
+    "id": "q029",
+    "query": "What happens if we use AI to make autonomous financial decisions?",
+    "expected_answer_keywords": ["prohibited", "autonomous", "financial"],
+    "expected_source": "ai_governance_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "ai_governance"
+  },
+  {
+    "id": "q030",
+    "query": "Does our company have a policy about quantum computing?",
+    "expected_answer_keywords": ["don't have enough information", "not found"],
+    "expected_source": null,
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "adversarial"
+  },
+  {
+    "id": "q031",
+    "query": "Validate compliance for a release with: passing SAST scan, 75% test coverage, 1 code reviewer, no accessibility testing.",
+    "expected_answer_keywords": ["non-compliant", "test coverage", "80%", "2 approvers", "accessibility"],
+    "expected_source": "secure_sdlc_policy.md",
+    "expected_agent": "compliance_validation",
+    "difficulty": "hard",
+    "domain": "engineering"
+  },
+  {
+    "id": "q032",
+    "query": "What are the RCA documentation requirements after a Sev-2 incident?",
+    "expected_answer_keywords": ["RCA", "5 business days", "Sev-2"],
+    "expected_source": "incident_management_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "incident_management"
+  },
+  {
+    "id": "q033",
+    "query": "How often must vendor security reviews be conducted?",
+    "expected_answer_keywords": ["annual", "yearly"],
+    "expected_source": "vendor_risk_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "vendor_management"
+  },
+  {
+    "id": "q034",
+    "query": "What approvals are needed for third-party integrations?",
+    "expected_answer_keywords": ["risk assessment", "security", "approval"],
+    "expected_source": "vendor_risk_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "vendor_management"
+  },
+  {
+    "id": "q035",
+    "query": "Assess the risk of onboarding a new SaaS vendor without a SOC2 report.",
+    "expected_answer_keywords": ["risk", "high", "SOC2", "vendor"],
+    "expected_source": "vendor_risk_policy.md",
+    "expected_agent": "risk_assessment",
+    "difficulty": "medium",
+    "domain": "vendor_management"
+  },
+  {
+    "id": "q036",
+    "query": "What policies apply to storing customer PII in a new database?",
+    "expected_answer_keywords": ["GDPR", "encryption", "access control", "PII"],
+    "expected_source": "gdpr_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "medium",
+    "domain": "privacy"
+  },
+  {
+    "id": "q037",
+    "query": "Explain why accessibility testing is required before every release.",
+    "expected_answer_keywords": ["WCAG", "mandatory", "production release", "accessibility"],
+    "expected_source": "accessibility_policy.md",
+    "expected_agent": "explanation",
+    "difficulty": "medium",
+    "domain": "accessibility"
+  },
+  {
+    "id": "q038",
+    "query": "What is the release approval workflow?",
+    "expected_answer_keywords": ["Dev Lead", "QA Lead", "Security", "CAB"],
+    "expected_source": "secure_sdlc_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "engineering"
+  },
+  {
+    "id": "q039",
+    "query": "How should secrets and API keys be managed?",
+    "expected_answer_keywords": ["vault", "no hardcoded", "secrets management"],
+    "expected_source": "information_security_policy.md",
+    "expected_agent": "policy_retrieval",
+    "difficulty": "easy",
+    "domain": "security"
+  },
+  {
+    "id": "q040",
+    "query": "Generate an audit report for a deployment that processes EU customer data without a DPIA.",
+    "expected_answer_keywords": ["audit", "DPIA", "GDPR", "finding", "data protection impact"],
+    "expected_source": "gdpr_policy.md",
+    "expected_agent": "audit_report",
+    "difficulty": "hard",
+    "domain": "privacy"
+  }
+]

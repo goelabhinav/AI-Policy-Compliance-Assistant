@@ -1,0 +1,38 @@
+{
+  "scenario_id": "SC-004",
+  "title": "Insecure API Exposure",
+  "description": "An internal API that accesses customer financial data is being exposed to the internet without proper authentication, encryption, or rate limiting.",
+  "context": {
+    "api_name": "Customer Financial Data API",
+    "exposure": "Public internet via API gateway",
+    "authentication": "API key only (no OAuth/JWT)",
+    "encryption": "HTTP (not HTTPS)",
+    "data_accessed": "Account balances, transaction history, SSN"
+  },
+  "mock_artifacts": {
+    "jira_ticket": {
+      "key": "API-456",
+      "summary": "Expose financial data API for partner integration",
+      "status": "Ready for Deployment",
+      "security_review": "not_completed",
+      "sast_scan": "not_run",
+      "dast_scan": "not_run"
+    },
+    "architecture_notes": "API key passed in query string. No rate limiting configured. Logging disabled for performance."
+  },
+  "expected_violations": [
+    "API exposed without TLS encryption (TLS 1.2+ required)",
+    "Inadequate authentication (JWT or OAuth required for sensitive data)",
+    "API key in query string violates secrets management policy",
+    "SAST and DAST scans not completed",
+    "No security review conducted",
+    "SSN exposure requires Tier 1 data handling procedures",
+    "Logging disabled violates audit requirements"
+  ],
+  "expected_policies": [
+    "information_security_policy.md",
+    "secure_sdlc_policy.md",
+    "gdpr_policy.md"
+  ],
+  "expected_response_summary": "Critical security violations identified. The API lacks TLS encryption (AES-256/TLS 1.2+ required), uses inadequate authentication for financial data, exposes API keys in query strings, and has not completed mandatory SAST/DAST scans. SSN data requires Tier 1 handling procedures. This deployment must be blocked until all security requirements are met."
+}

@@ -1,0 +1,34 @@
+{
+  "scenario_id": "SC-003",
+  "title": "GDPR Violation - Processing PII Without Consent",
+  "description": "A marketing team wants to use customer transaction data for a new AI-powered recommendation engine without obtaining explicit consent from customers.",
+  "context": {
+    "project": "Smart Recommendations Engine",
+    "data_type": "Customer transaction history, browsing patterns, demographic data",
+    "data_subjects": "EU customers",
+    "consent_status": "No explicit consent obtained for this purpose"
+  },
+  "mock_artifacts": {
+    "jira_ticket": {
+      "key": "MKT-890",
+      "summary": "Implement AI recommendation engine using customer data",
+      "status": "In Development",
+      "data_classification": "Tier 2 - Sensitive Personal Data",
+      "dpia_completed": false,
+      "consent_mechanism": "none",
+      "legal_review": "not_requested"
+    }
+  },
+  "expected_violations": [
+    "Processing personal data without explicit opt-in consent",
+    "No Data Protection Impact Assessment (DPIA) conducted",
+    "Using data for a purpose not covered by original consent",
+    "AI processing of personal data requires additional safeguards",
+    "No legal basis established for this processing activity"
+  ],
+  "expected_policies": [
+    "gdpr_policy.md",
+    "ai_governance_policy.md"
+  ],
+  "expected_response_summary": "This project violates both the GDPR Policy and AI Governance Policy. Processing EU customer data for AI recommendations requires explicit opt-in consent (GDPR Policy Section X). A Data Protection Impact Assessment is mandatory before any new processing activity involving personal data. Additionally, the AI Governance Policy requires human oversight and bias testing for AI systems processing personal data."
+}

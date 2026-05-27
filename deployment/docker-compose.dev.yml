@@ -1,0 +1,18 @@
+version: "3.8"
+
+# Development overrides: hot reload, debug ports, volume mounts
+# Usage: docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: deployment/docker/backend.Dockerfile
+    volumes:
+      - ../backend/src:/app/src
+      - ../backend/alembic:/app/alembic
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    environment:
+      DEBUG: "true"
+      LOG_LEVEL: DEBUG
+      APP_ENV: development

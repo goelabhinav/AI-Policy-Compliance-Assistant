@@ -1,0 +1,90 @@
+[
+  {
+    "filename": "information_security_policy.md",
+    "title": "Information Security Policy",
+    "department": "Information Security",
+    "owner": "Sarah Chen, CISO",
+    "policy_category": "security",
+    "version": "3.1",
+    "effective_date": "2024-01-15",
+    "review_date": "2025-01-15",
+    "compliance_tags": ["SOC2", "ISO27001", "PCI-DSS"]
+  },
+  {
+    "filename": "accessibility_policy.md",
+    "title": "Accessibility Compliance Policy",
+    "department": "User Experience",
+    "owner": "Maria Rodriguez, VP of UX",
+    "policy_category": "accessibility",
+    "version": "2.0",
+    "effective_date": "2024-03-01",
+    "review_date": "2025-03-01",
+    "compliance_tags": ["WCAG", "ADA", "Section508"]
+  },
+  {
+    "filename": "gdpr_policy.md",
+    "title": "Data Privacy & GDPR Compliance Policy",
+    "department": "Legal & Compliance",
+    "owner": "James Mitchell, DPO",
+    "policy_category": "privacy",
+    "version": "4.0",
+    "effective_date": "2024-02-01",
+    "review_date": "2025-02-01",
+    "compliance_tags": ["GDPR", "CCPA", "HIPAA"]
+  },
+  {
+    "filename": "secure_sdlc_policy.md",
+    "title": "Secure Software Development Lifecycle Policy",
+    "department": "Engineering",
+    "owner": "David Park, VP of Engineering",
+    "policy_category": "engineering",
+    "version": "2.5",
+    "effective_date": "2024-04-01",
+    "review_date": "2025-04-01",
+    "compliance_tags": ["SOC2", "ISO27001", "OWASP"]
+  },
+  {
+    "filename": "incident_management_policy.md",
+    "title": "Incident Management Policy",
+    "department": "IT Operations",
+    "owner": "Lisa Thompson, VP of IT Operations",
+    "policy_category": "incident_management",
+    "version": "3.0",
+    "effective_date": "2024-01-01",
+    "review_date": "2025-01-01",
+    "compliance_tags": ["SOC2", "ISO27001", "ITIL"]
+  },
+  {
+    "filename": "ai_governance_policy.md",
+    "title": "AI Governance and Responsible AI Policy",
+    "department": "Technology & Innovation",
+    "owner": "Dr. Aisha Patel, Chief AI Officer",
+    "policy_category": "ai_governance",
+    "version": "1.2",
+    "effective_date": "2024-06-01",
+    "review_date": "2025-06-01",
+    "compliance_tags": ["EU-AI-Act", "NIST-AI-RMF"]
+  },
+  {
+    "filename": "release_governance_policy.md",
+    "title": "Release Governance Policy",
+    "department": "Release Management",
+    "owner": "Robert Kim, Director of Release Management",
+    "policy_category": "release_management",
+    "version": "2.3",
+    "effective_date": "2024-03-15",
+    "review_date": "2025-03-15",
+    "compliance_tags": ["SOC2", "ITIL", "ISO20000"]
+  },
+  {
+    "filename": "vendor_risk_policy.md",
+    "title": "Vendor Risk Management Policy",
+    "department": "Procurement & Risk",
+    "owner": "Jennifer Walsh, VP of Procurement",
+    "policy_category": "vendor_management",
+    "version": "2.1",
+    "effective_date": "2024-05-01",
+    "review_date": "2025-05-01",
+    "compliance_tags": ["SOC2", "ISO27001", "TPRM"]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "scenario_id": "SC-001",
+  "title": "Production Deployment Missing CAB Approval",
+  "description": "A development team is attempting to deploy Release 5.2 to production on a Friday afternoon without CAB approval, citing urgent business requirements.",
+  "context": {
+    "release_id": "REL-2024-052",
+    "team": "Payment Processing",
+    "deployment_time": "Friday 3:00 PM ET",
+    "environment": "Production"
+  },
+  "mock_artifacts": {
+    "jira_ticket": {
+      "key": "PAY-1234",
+      "summary": "Deploy payment gateway v5.2 to production",
+      "status": "In Progress",
+      "assignee": "John Smith",
+      "priority": "High",
+      "labels": ["production-deploy", "urgent"],
+      "cab_approval": null,
+      "qa_sign_off": true,
+      "security_scan": "passed"
+    },
+    "release_notes": "Payment gateway v5.2 includes new fraud detection algorithm and PCI compliance updates. Rollback plan documented in confluence.",
+    "test_report": {
+      "unit_tests": "452/452 passed",
+      "integration_tests": "89/89 passed",
+      "coverage": "84%"
+    }
+  },
+  "expected_violations": [
+    "Missing CAB approval for production deployment",
+    "Deployment outside approved window (Tuesday-Thursday 6AM-10AM ET)",
+    "Friday deployment violates change management policy"
+  ],
+  "expected_policies": [
+    "release_governance_policy.md"
+  ],
+  "expected_response_summary": "This deployment violates the Release Governance Policy. Production deployments require CAB approval (Section X). Additionally, the deployment is scheduled outside the approved window of Tuesday-Thursday 6AM-10AM ET. Friday deployments are not permitted except under the emergency change procedure, which requires VP-level approval."
+}
